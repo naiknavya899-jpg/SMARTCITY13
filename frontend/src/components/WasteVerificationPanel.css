@@ -1,0 +1,23 @@
+.waste-verification-panel{padding:14px;border:1px solid #e5e7f0;border-radius:10px;background:#fff}
+.waste-verification-note{margin:0 0 11px;padding:9px;border:1px solid #f2e2bd;border-radius:7px;background:#fff9ec;color:#775b29;font-size:9px;line-height:1.5}
+.waste-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-bottom:12px}
+.waste-summary>span{display:grid;gap:5px;min-width:0;padding:9px;border:1px solid #eceef4;border-radius:7px;background:#fafbfe}
+.waste-summary small,.waste-verification-history span{color:#8891a3;font-size:8px}
+.waste-summary b{color:#48536a;font-size:9px;line-height:1.45;overflow-wrap:anywhere}
+.waste-verification-form{display:grid;gap:9px}
+.waste-verification-form>label:not(.waste-confirm){display:grid;gap:5px;color:#566178;font-size:9px;font-weight:650}
+.waste-verification-form select,.waste-verification-form textarea{width:100%;padding:9px;border:1px solid #e1e4ec;border-radius:7px;background:white;color:#39445b;font:inherit;font-size:10px}
+.waste-verification-form textarea{min-height:74px;resize:vertical}
+.waste-confirm{display:flex;align-items:flex-start;gap:7px;color:#69738a;font-size:9px;line-height:1.45}
+.waste-confirm input{accent-color:#6957d8}
+.waste-verification-form>button{justify-self:start;padding:8px 12px;border:0;border-radius:7px;background:linear-gradient(100deg,#2563eb,#7c3aed);color:white;font:inherit;font-size:9px;font-weight:700;cursor:pointer}
+.waste-verification-form>button:disabled{opacity:.5;cursor:not-allowed}
+.waste-verification-error{margin:0;color:#b42335;font-size:9px}
+.waste-verification-history{margin-top:14px}
+.waste-verification-history h4{margin:0 0 8px;color:#465169;font-size:10px}
+.waste-verification-history>p{margin:0;color:#9299a8;font-size:9px}
+.waste-verification-history ol{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.waste-verification-history li{display:grid;gap:4px;padding:9px;border:1px solid #eceef4;border-radius:7px}
+.waste-verification-history li>b{color:#49536a;font-size:9px;text-transform:capitalize}
+.waste-verification-history li>p{margin:0;color:#69738a;font-size:9px;line-height:1.5;overflow-wrap:anywhere}
+@media(max-width:620px){.waste-summary{grid-template-columns:1fr}}
